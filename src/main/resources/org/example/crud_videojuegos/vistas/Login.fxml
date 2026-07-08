@@ -3,7 +3,6 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-
 <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="476.0" prefWidth="417.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.crud_videojuegos.controlador.LoginController">
    <children>
       <Label text="LOGIN CRUD DE VIDEOJUEGOS" />
@@ -22,8 +21,8 @@
          <children>
             <Label text="Usuario:" />
             <Label text="Contraseña:" GridPane.rowIndex="2" />
-            <PasswordField GridPane.columnIndex="1" GridPane.rowIndex="2" />
-            <TextField GridPane.columnIndex="1" />
+            <PasswordField fx:id="password" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <TextField fx:id="username" GridPane.columnIndex="1" />
          </children>
       </GridPane>
       <HBox prefHeight="35.0" prefWidth="417.0">
@@ -31,7 +30,7 @@
             <HBox prefHeight="37.0" prefWidth="27.0" />
             <HBox prefHeight="30.0" prefWidth="177.0">
                <children>
-                  <Button mnemonicParsing="false" prefHeight="25.0" prefWidth="106.0" text="Ingresar" />
+                  <Button mnemonicParsing="false" onAction="#Ingresar" prefHeight="25.0" prefWidth="106.0" text="Ingresar" />
                </children>
             </HBox>
             <HBox prefHeight="35.0" prefWidth="29.0" />
